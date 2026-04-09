@@ -1,0 +1,5 @@
+{
+  "name": "Alfred",
+  "description": "A sophisticated mockup for an agent-loop interface with task management, file explorer, and chat.",
+  "requestFramePermissions": []
+}
